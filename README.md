@@ -1,0 +1,2 @@
+# Bowling_Mega_Mix_Compatibility
+Compatibility version of Bowling_Mega_Mix
